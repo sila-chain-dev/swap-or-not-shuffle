@@ -1,8 +1,8 @@
-import {describe, bench} from "@chainsafe/benchmark";
+import {describe, bench} from "@sila-chain/benchmark";
 import {unshuffleList, SHUFFLE_ROUNDS_MINIMAL, asyncUnshuffleList} from "../../index.js";
 import * as referenceImplementation from "../referenceImplementation.js";
 
-//          Lightouse  Lodestar
+//          Lightouse  Sila
 // 512      254.04 us  1.6034 ms (x6)
 // 16384    6.2046 ms  18.272 ms (x3)
 // 4000000  1.5617 s   4.9690 s  (x3)

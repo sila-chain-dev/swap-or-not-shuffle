@@ -1,6 +1,6 @@
 {
-  "name": "@chainsafe/swap-or-not-shuffle-linux-arm64-gnu",
-  "version": "0.0.2",
+  "name": "@sila-chain/swap-or-not-shuffle-linux-arm64-gnu",
+  "version": "1.2.1",
   "os": [
     "linux"
   ],
@@ -19,8 +19,8 @@
     "node": ">= 18"
   },
   "keywords": [
-    "ethereum",
-    "eth2",
+    "sila",
+    "sil2",
     "consensus-spec",
     "swap-or-not-shuffle",
     "swap-or-not",
@@ -28,11 +28,11 @@
     "shuffle",
     "napi-rs",
     "rust",
-    "lodestar",
-    "ChainSafe"
+    "sila",
+    "Sila"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/ChainSafe/swap-or-not-shuffle"
+    "url": "git+https://github.com/sila-chain-dev/swap-or-not-shuffle.git"
   }
 }

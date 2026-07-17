@@ -1,5 +1,5 @@
 {
-  "name": "@chainsafe/swap-or-not-shuffle",
+  "name": "@sila-chain/swap-or-not-shuffle",
   "version": "1.2.1",
   "scripts": {
     "artifacts": "napi artifacts",
@@ -32,11 +32,11 @@
   "license": "MIT",
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
-    "@chainsafe/as-sha256": "^0.5.0",
-    "@chainsafe/benchmark": "^1.2.3",
-    "@lodestar/params": "^1.27.0",
-    "@lodestar/state-transition": "^1.27.0",
-    "@lodestar/utils": "^1.27.0",
+    "@sila-chain/as-sha256": "git+https://github.com/sila-chain-dev/as-sha256.git#v0.2.4-sila.2",
+    "@sila-chain/benchmark": "git+https://github.com/sila-chain/benchmark.git#v1.2.3-sila.1",
+    "@sila-chain/params": "git+https://github.com/sila-chain-dev/params.git#v1.44.0-sila.1",
+    "@sila-chain/state-transition": "^1.27.0",
+    "@sila-chain/utils": "git+https://github.com/sila-chain-dev/utils.git#v1.44.0-sila.1",
     "@napi-rs/cli": "^3.0.0-alpha.70",
     "@types/node": "^22.13.2",
     "bigint-buffer": "^1.1.5",
@@ -46,15 +46,16 @@
     "vitest": "^3.0.5"
   },
   "resolutions": {
-    "@chainsafe/pubkey-index-map": "npm:@chainsafe/pubkey-index-map@3.0.0",
-    "rollup": "npm:@rollup/wasm-node@*"
+    "@sila-chain/pubkey-index-map": "git+https://github.com/sila-chain-dev/pubkey-index-map.git#v3.0.0-sila.1",
+    "rollup": "npm:@rollup/wasm-node@*",
+    "**/@sila-chain/pubkey-index-map": "git+https://github.com/sila-chain-dev/pubkey-index-map.git#v3.0.0-sila.1"
   },
   "engines": {
     "node": ">= 18"
   },
   "keywords": [
-    "ethereum",
-    "eth2",
+    "sila",
+    "sil2",
     "consensus-spec",
     "swap-or-not-shuffle",
     "swap-or-not",
@@ -62,19 +63,26 @@
     "shuffle",
     "napi-rs",
     "rust",
-    "lodestar",
-    "ChainSafe"
+    "sila",
+    "Sila"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/ChainSafe/swap-or-not-shuffle"
+    "url": "git+https://github.com/sila-chain-dev/swap-or-not-shuffle.git"
   },
   "packageManager": "yarn@4.6.0",
   "optionalDependencies": {
-    "@chainsafe/swap-or-not-shuffle-darwin-arm64": "0.0.2",
-    "@chainsafe/swap-or-not-shuffle-linux-arm64-gnu": "0.0.2",
-    "@chainsafe/swap-or-not-shuffle-linux-arm64-musl": "0.0.2",
-    "@chainsafe/swap-or-not-shuffle-linux-x64-musl": "0.0.2",
-    "@chainsafe/swap-or-not-shuffle-win32-arm64-msvc": "0.0.2"
-  }
+    "@sila-chain/swap-or-not-shuffle-darwin-arm64": "1.2.1",
+    "@sila-chain/swap-or-not-shuffle-linux-arm64-gnu": "1.2.1",
+    "@sila-chain/swap-or-not-shuffle-linux-arm64-musl": "1.2.1",
+    "@sila-chain/swap-or-not-shuffle-linux-x64-musl": "1.2.1",
+    "@sila-chain/swap-or-not-shuffle-win32-arm64-msvc": "1.2.1",
+    "@sila-chain/swap-or-not-shuffle-darwin-x64": "1.2.1",
+    "@sila-chain/swap-or-not-shuffle-linux-x64-gnu": "1.2.1",
+    "@sila-chain/swap-or-not-shuffle-win32-x64-msvc": "1.2.1"
+  },
+  "bugs": {
+    "url": "https://github.com/sila-chain-dev/swap-or-not-shuffle/issues"
+  },
+  "homepage": "https://github.com/sila-chain-dev/swap-or-not-shuffle#readme"
 }

@@ -8,8 +8,8 @@ use napi::{
 };
 use napi_derive::napi;
 
-use ethereum_hashing::hash_fixed;
-use ethereum_types::H256;
+use sila_hashing::hash_fixed;
+use sila_types::H256;
 
 #[napi]
 pub const SHUFFLE_ROUNDS_MINIMAL: u32 = 10;
@@ -99,7 +99,7 @@ impl ShufflingManager {
 /// It holds that: shuffle_list(shuffle_list(l, r, s, true), r, s, false) == l
 ///           and: shuffle_list(shuffle_list(l, r, s, false), r, s, true) == l
 ///
-/// The Eth2.0 spec mostly uses shuffling with `forwards == false`, because backwards
+/// The Sil2.0 spec mostly uses shuffling with `forwards == false`, because backwards
 /// shuffled lists are slightly easier to specify, and slightly easier to compute.
 ///
 /// The forwards shuffling of a list is equivalent to:

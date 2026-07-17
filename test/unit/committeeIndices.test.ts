@@ -5,8 +5,8 @@ import {
   MAX_EFFECTIVE_BALANCE_ELECTRA,
   SHUFFLE_ROUND_COUNT,
   SYNC_COMMITTEE_SIZE,
-} from "@lodestar/params";
-import {computeProposerIndex} from "@lodestar/state-transition";
+} from "@sila-chain/params";
+import {computeProposerIndex} from "@sila-chain/state-transition";
 import {describe, expect, it} from "vitest";
 
 import {computeProposerIndexElectra, computeSyncCommitteeIndicesElectra} from "../../index.js";

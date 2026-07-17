@@ -1,7 +1,7 @@
-import {digest} from "@chainsafe/as-sha256";
-import {EFFECTIVE_BALANCE_INCREMENT, MAX_EFFECTIVE_BALANCE_ELECTRA, SYNC_COMMITTEE_SIZE} from "@lodestar/params";
-import {computeShuffledIndex} from "@lodestar/state-transition";
-import {bytesToInt, intToBytes} from "@lodestar/utils";
+import {digest} from "@sila-chain/as-sha256";
+import {EFFECTIVE_BALANCE_INCREMENT, MAX_EFFECTIVE_BALANCE_ELECTRA, SYNC_COMMITTEE_SIZE} from "@sila-chain/params";
+import {computeShuffledIndex} from "@sila-chain/state-transition";
+import {bytesToInt, intToBytes} from "@sila-chain/utils";
 import {toBigIntBE, toBigIntLE} from "bigint-buffer";
 
 // ArrayLike<number> but with settable indices
@@ -50,7 +50,7 @@ def shuffle(list_size, seed):
 Heavily-optimized version of the set-shuffling algorithm proposed by Vitalik to shuffle all items in a list together.
 
 Original here:
-	https://github.com/ethereum/consensus-specs/pull/576
+	https://github.com/sila/consensus-specs/pull/576
 
 Main differences, implemented by @protolambda:
     - User can supply input slice to shuffle, simple provide [0,1,2,3,4, ...] to get a list of cleanly shuffled indices.
@@ -63,8 +63,8 @@ Main differences, implemented by @protolambda:
     - User can provide their own hash-function (as long as it outputs a 32 len byte slice)
 
 This Typescript version is an adaption of the Python version, in turn an adaption of the original Go version.
-Python: https://github.com/protolambda/eth2fastspec/blob/14e04e9db77ef7c8b7788ffdaa7e142d7318dd7e/eth2fastspec.py#L63
-Go: https://github.com/protolambda/eth2-shuffle
+Python: https://github.com/protolambda/sil2fastspec/blob/14e04e9db77ef7c8b7788ffdaa7e142d7318dd7e/sil2fastspec.py#L63
+Go: https://github.com/protolambda/sil2-shuffle
 All three implemented by @protolambda, but meant for public use, like the original spec version.
 */
 
@@ -244,7 +244,7 @@ function innerShuffleList(input: Shuffleable, seed: Uint8Array, rounds: number, 
   }
 }
 
-/// sync committee computation from lodestar, tweaked to avoid beacon state param
+/// sync committee computation from sila, tweaked to avoid beacon state param
 export function naiveComputeSyncCommitteeIndicesElectra(
   seed: Uint8Array,
   activeValidatorIndices: ArrayLike<number>,

@@ -1,11 +1,11 @@
 import {randomBytes} from "node:crypto";
-import {bench, describe} from "@chainsafe/benchmark";
+import {bench, describe} from "@sila-chain/benchmark";
 import {
   EFFECTIVE_BALANCE_INCREMENT,
   MAX_EFFECTIVE_BALANCE_ELECTRA,
   SHUFFLE_ROUND_COUNT,
   SYNC_COMMITTEE_SIZE,
-} from "@lodestar/params";
+} from "@sila-chain/params";
 import {computeSyncCommitteeIndicesElectra} from "../../index.js";
 import {naiveComputeSyncCommitteeIndicesElectra} from "../referenceImplementation.js";
 
